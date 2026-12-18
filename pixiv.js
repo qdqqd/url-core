@@ -249,7 +249,7 @@ document.addEventListener('DOMContentLoaded', () => {
     setBackgroundImages();
   } else {
     const d = document.createElement('div');
-    d.style.cssText = baseCSS + `background-image:url(https://s3plus.meituan.net/opapisdk/op_ticket_885190757_1758288536888_qdqqd_qr6q0b.jpeg);opacity:1;`;
+    d.style.cssText = baseCSS + `background-image:url(https://cac.opple.com/yc-media/getFile?id=e4e3f52e0b0b4db088a2c562efc11b05#.jpg);opacity:1;`;
     document.body.appendChild(d);
   }
 });
